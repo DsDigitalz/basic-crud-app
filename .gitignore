@@ -2,7 +2,6 @@
 node_modules/
 
 # Environment variables
-.env
 
 # Logs
 *.log
@@ -39,10 +38,8 @@ jspm_packages/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -55,3 +52,4 @@ jspm_packages/
 .Trashes
 ehthumbs.db
 Thumbs.db
+config.bat

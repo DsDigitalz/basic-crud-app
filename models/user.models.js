@@ -45,7 +45,7 @@ userSchema.pre("save", async function (next) {
     // Hash the password with a salt round of 12
     const salt = await bcrypt.genSalt(12);
     this.password = await bcrypt.hash(this.password, salt);
-    next();
+    // No need to call next() in async pre-save hooks
   } catch (error) {
     next(error);
   }
